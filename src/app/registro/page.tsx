@@ -1,4 +1,4 @@
-'use cliente';
+'use client';
 import Link  from 'next/link';
 import {useRegistro} from '@/app/hooks/useRegistro';
 export default function Registro(){
@@ -42,7 +42,7 @@ export default function Registro(){
             </form>
             <div style={{marginTop:'20px'}}>
                 <Link href="/" className='text-blue-500 houver:underline'>
-                Já tem uma conta? Faaça o login
+                Já tem uma conta? Faça o login!
                 </Link>
             </div>
         </div>
